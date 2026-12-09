@@ -40,3 +40,14 @@ Each README explains how to reproduce the result and what the project cannot con
 Start with a highlight's README, run the example, then the tests. Change an input and explain why the output changed. The projects document their false positives and limitations so they hold up to technical discussion in interviews.
 
 The newer utilities were built with AI assistance; the goal is to keep the code and the decisions open to review, with a verifiable scope. Coursework and web-development repositories remain available under the profile's Repositories tab, kept separate from this curated cybersecurity selection.
+
+
+## Projects validated locally on 2026-12-09
+
+Publication is pending for these AI-assisted personal projects. Each example uses synthetic input.
+
+| Project | Language | Verified example |
+| --- | --- | --- |
+| Patch Panel Ledger | Java | Only p3 can serve the console. The printer and camera still have two possible ports each. |
+| Feed Loss Budget | C# | Losing feed A leaves the console unserved and pushes feed B 150 W above its modeled capacity. |
+| Audit Sample Design | Python | For 100 items with at least five affected, 45 random draws without replacement reach 95% detection probability. |
