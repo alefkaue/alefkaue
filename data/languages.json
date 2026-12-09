@@ -1,18 +1,18 @@
 {
   "username": "alefkaue",
-  "generated_at": "2026-12-09T18:27:02Z",
-  "repos_counted": 39,
-  "total_bytes": 1570187,
+  "generated_at": "2026-12-09T18:29:08Z",
+  "repos_counted": 42,
+  "total_bytes": 1583283,
   "selection": "Selected languages; remaining languages are grouped as Other. Not a proficiency score.",
   "all_languages": {
     "TypeScript": 602840,
-    "Python": 369041,
+    "Python": 375523,
     "JavaScript": 214591,
     "HTML": 157345,
     "CSS": 67933,
     "SCSS": 46989,
-    "C#": 31548,
-    "Java": 25468,
+    "C#": 34993,
+    "Java": 28637,
     "C++": 24764,
     "PowerShell": 9185,
     "HCL": 8687,
@@ -27,27 +27,27 @@
     {
       "name": "TypeScript",
       "bytes": 602840,
-      "pct": 38.4
+      "pct": 38.1
     },
     {
       "name": "Python",
-      "bytes": 369041,
-      "pct": 23.5
+      "bytes": 375523,
+      "pct": 23.7
     },
     {
       "name": "JavaScript",
       "bytes": 214591,
-      "pct": 13.7
+      "pct": 13.6
     },
     {
       "name": "C#",
-      "bytes": 31548,
-      "pct": 2.0
+      "bytes": 34993,
+      "pct": 2.2
     },
     {
       "name": "Java",
-      "bytes": 25468,
-      "pct": 1.6
+      "bytes": 28637,
+      "pct": 1.8
     },
     {
       "name": "C++",
@@ -57,7 +57,7 @@
     {
       "name": "Other",
       "bytes": 301935,
-      "pct": 19.2
+      "pct": 19.1
     }
   ]
 }
